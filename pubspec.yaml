@@ -1,0 +1,48 @@
+name: central_chamados_fatec
+description: Central de chamados técnicos da Fatec Rio Preto
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 🔥 Firebase e autenticação
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+  firebase_messaging: ^15.1.2
+  shared_preferences: ^2.3.2
+
+  # 🔑 Login com Google
+  google_sign_in: ^6.2.1
+
+  # 💅 Utilidades e UI
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  flutter_svg: ^2.0.10+1
+  cupertino_icons: ^1.0.8
+  fl_chart: ^0.68.0
+
+  # 📦 Pacotes para QR Code e geração de PDF
+  qr_flutter: ^4.1.0  # Pacote para gerar QR Code
+  pdf: ^3.10.7  # Pacote para gerar PDF
+  printing: ^5.12.0  # Pacote para imprimir PDFs
+  mobile_scanner: ^7.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/google_logo.png

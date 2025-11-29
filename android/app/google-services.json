@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "558312210897",
+    "project_id": "central-chamados-fatec",
+    "storage_bucket": "central-chamados-fatec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558312210897:android:cd531dde4993bfc9b5a0f0",
+        "android_client_info": {
+          "package_name": "com.example.central_chamados_fatec"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "558312210897-fp819toqieq5j80cvm9egcotrcdrldhg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.central_chamados_fatec",
+            "certificate_hash": "fda6bfbe41a5beae2df904aac418dc61f7e7478b"
+          }
+        },
+        {
+          "client_id": "558312210897-cf0j2nspq1sj98mhkv0g5i44ak0tccq8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIWONuWcOA2Jf6cuJOZe6YdUSxWpEzKBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "558312210897-cf0j2nspq1sj98mhkv0g5i44ak0tccq8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

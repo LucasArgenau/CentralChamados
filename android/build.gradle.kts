@@ -1,0 +1,40 @@
+// 1️⃣ Buildscript com classpath do Google Services
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.1.1")
+        classpath("com.google.gms:google-services:4.3.15") // Para Firebase/Google Sign-In
+    }
+}
+
+// 2️⃣ Repositórios para todos os projetos
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// 3️⃣ Redireciona buildDir (se você mantém essa configuração customizada)
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("../../build")
+        .get()
+rootProject.layout.buildDirectory.value(newBuildDir)
+
+subprojects {
+    val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
+    project.layout.buildDirectory.value(newSubprojectBuildDir)
+}
+
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// 4️⃣ Task de limpeza
+tasks.register<Delete>("clean") {
+    delete(rootProject.layout.buildDirectory)
+}
